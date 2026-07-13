@@ -1,3 +1,5 @@
+# Copyright 2026 AndycptOrg
+
 import math
 import random
 import pygame
